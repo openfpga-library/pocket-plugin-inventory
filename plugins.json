@@ -74,6 +74,17 @@
       "requires_input": false,
       "pupdate": { "phase": "after" },
       "links": ["https://github.com/mmnbass/openfpga-System32"]
+    },
+    {
+      "id": "model1-roms",
+      "repo": "dennisbohn/pocket-plugin-model1",
+      "name": "Sega Model 1 ROMs",
+      "author": "Chainy",
+      "description": "Builds the game files for the Chainy Sega Model 1 core (Virtua Racing, Virtua Formula, Virtua Fighter, Star Wars Arcade, Wing War) from your own MAME sets, and each game's empty save files. Put the set zips in Assets/segamodel1/common. No ROMs included; no network access.",
+      "tags": ["model1", "arcade", "roms"],
+      "requires_input": false,
+      "pupdate": { "phase": "after" },
+      "links": ["https://github.com/dennisbohn/openfpga-model1"]
     }
   ]
 }
