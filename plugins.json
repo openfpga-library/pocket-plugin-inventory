@@ -74,6 +74,17 @@
       "requires_input": false,
       "pupdate": { "phase": "after" },
       "links": ["https://github.com/mmnbass/openfpga-System32"]
+    },
+    {
+      "id": "neomilliecd-discs",
+      "repo": "uniplexed/neomillie-cd-plugin",
+      "name": "NeoMillieCD Discs",
+      "author": "uniplexed",
+      "description": "Converts the Neo Geo CD disc images in Assets/ngcd/common (CUE, CHD, CCD, MDS, NRG, CDI) to BIN/CUE or .mlcd, so the NeoMillieCD core can load them. Asks which format to write and whether to keep the originals. No discs or BIOS included; no network access.",
+      "tags": ["neogeo", "cd", "discs"],
+      "requires_input": true,
+      "pupdate": { "phase": "after" },
+      "links": ["https://github.com/uniplexed/neomillie"]
     }
   ]
 }
