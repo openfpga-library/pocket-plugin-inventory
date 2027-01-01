@@ -109,6 +109,16 @@
       "links": []
     },
     {
+      "id": "romm-sync",
+      "repo": "frozenwizard/pocket-sync-romm-plugin",
+      "name": "RomM Sync",
+      "author": "frozenwizard",
+      "description": "Syncs games, saves, memories and BIOS from the pocket to a RomM server",
+      "tags": ["romm", "memories", "saves", "sync"],
+      "requires_input": true,
+      "links": ["https://github.com/rommapp/romm"]
+    },
+    {
       "id": "neomillie-games",
       "repo": "uniplexed/neomillie-games-plugin",
       "name": "NeoMillie Games",
